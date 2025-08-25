@@ -1,0 +1,134 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #0c2461, #1e3799);
+    color: white;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.game-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.prize-levels {
+    width: 250px;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.level {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    background-color: #0a3d62;
+    transition: all 0.3s;
+}
+
+.level.current {
+    background-color: #f6b93b;
+    color: #000;
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+.question-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.question-container {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#question {
+    font-size: 1.8rem;
+    line-height: 1.5;
+}
+
+.options-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.option {
+    padding: 15px;
+    font-size: 1.2rem;
+    background-color: #0a3d62;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.option:hover {
+    background-color: #1e5799;
+    transform: scale(1.02);
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.controls button {
+    padding: 10px 20px;
+    background-color: #e55039;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.controls button:hover {
+    background-color: #eb2f06;
+}
+
+.controls button:disabled {
+    background-color: #777;
+    cursor: not-allowed;
+}
+
+/* تصميم متجاوب للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .game-container {
+        flex-direction: column;
+    }
+    
+    .prize-levels {
+        width: 100%;
+        order: 2;
+    }
+    
+    .options-container {
+        grid-template-columns: 1fr;
+    }
+}
